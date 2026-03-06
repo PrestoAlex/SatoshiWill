@@ -1,0 +1,32 @@
+{
+  "name": "satoshiwill-contracts",
+  "version": "1.0.0",
+  "description": "SatoshiWill — Bitcoin Inheritance Protocol on OP_NET",
+  "type": "module",
+  "scripts": {
+    "build:registry":    "asc src/registry/index.ts --target release --config asconfig-registry.json",
+    "build:vault":       "asc src/vault/index.ts --target release --config asconfig-vault.json",
+    "build:inactivity":  "asc src/inactivity/index.ts --target release --config asconfig-inactivity.json",
+    "build:beneficiary": "asc src/beneficiary/index.ts --target release --config asconfig-beneficiary.json",
+    "build:all":         "npm run build:registry && npm run build:vault && npm run build:inactivity && npm run build:beneficiary",
+    "deploy:ts":         "tsx deploy.ts",
+    "deploy:registry":   "set WASM_PATH=./build/WillRegistryContract.wasm&& npm run deploy:ts",
+    "deploy:vault":      "set WASM_PATH=./build/VaultContract.wasm&& npm run deploy:ts",
+    "deploy:inactivity": "set WASM_PATH=./build/InactivityCheck.wasm&& npm run deploy:ts",
+    "deploy:beneficiary":"set WASM_PATH=./build/BeneficiaryRegistry.wasm&& npm run deploy:ts"
+  },
+  "dependencies": {
+    "@assemblyscript/loader": "^0.28.9",
+    "@btc-vision/as-bignum": "^0.1.2",
+    "@btc-vision/assemblyscript": "^0.29.2",
+    "@btc-vision/bitcoin": "^7.0.0-rc.6",
+    "@btc-vision/btc-runtime": "^1.11.0-rc.10",
+    "@btc-vision/opnet-transform": "^1.2.0",
+    "@btc-vision/transaction": "^1.8.0-rc.10",
+    "dotenv": "^17.3.1",
+    "opnet": "^1.8.1-rc.17"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}

@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+*.wasm
+*.wat
+
+# Environment variables
+.env
+
+# Logs
+*.log

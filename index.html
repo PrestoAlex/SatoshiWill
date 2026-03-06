@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SatoshiWill — Secure your Bitcoin legacy</title>
+    <meta name="description" content="The first Bitcoin inheritance protocol. Trustless. Transparent. Forever." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <script>
+      // ── Contract Addresses ──────────────────────────────────────────
+      window.SATOSHIWILL_REGISTRY_CONTRACT    = 'opt1sqrddty0d2vyslwa897dfgafew5d4scddu5mnq523';
+      window.SATOSHIWILL_VAULT_CONTRACT       = 'opt1sqpdphsts3p9r6wvl9jv0ydaa3nqtssnvpg4283al';
+      window.SATOSHIWILL_INACTIVITY_CONTRACT  = 'opt1sqqrgnhmcsueys83edl0d5qv57n25k4z5mqty6e32';
+      window.SATOSHIWILL_BENEFICIARY_CONTRACT = 'opt1sqzhqapd9xrclq262739d70j46eqfdjrcxuyde996';
+
+      // ── Custom Background Image (optional) ─────────────────────────
+      // Place your PNG in /public/assets/custom-background.png:
+      window.SATOSHIWILL_BG_IMAGE = '/assets/custom-background.png';
+
+      // ── Background Music ───────────────────────────────────────────
+      // Place your MP3 in /public/background-music.mp3
+      // Music auto-plays on first user interaction (browser policy)
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
